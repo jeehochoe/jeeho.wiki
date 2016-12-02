@@ -19,4 +19,7 @@
 2. Jeeho
 
 * Batch server (python or whatever..) 
-* Web front (report looking page with RoR)
+* Web front (report looking page with scala play)
+ - scala: http://www.scala-lang.org/
+ - coursera: https://www.coursera.org/learn/progfun1/lecture/0AMxq/lecture-2-4-scala-syntax-summary
+ - play: http://jto.github.io/articles/play_anatomy_part1_bootstrap/
