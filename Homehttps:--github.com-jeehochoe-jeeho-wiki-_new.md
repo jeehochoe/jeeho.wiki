@@ -6,6 +6,7 @@
 
 * Websocket server (Node.js)
 * Web client (whatever) 
+* Repository: https://github.com/ranicho/rani
 
 2. Lia
 
