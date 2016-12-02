@@ -2,7 +2,7 @@
 
 ## 1. First week (commit by Dec 11th) 
 
-1. Rebecca 
+1. Rani
 
 * Websocket server (Node.js)
  - Node.js: https://nodejs.org
@@ -16,7 +16,7 @@
 * Websocket Load Test Blog Post
  - https://www.nginx.com/blog/nginx-websockets-performance
 
-2. Lia
+2. Jeeho
 
 * Batch server (python or whatever..) 
 * Web front (report looking page with RoR)
